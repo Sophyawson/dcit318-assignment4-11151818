@@ -1,0 +1,13 @@
+C:\Users\Ama Addae Montford\Desktop\dcit318-assignment4-11151818\dcit318-assignment4-1115818\PharmacyInventorySystem\obj\Debug\PharmacyInventorySystem.csproj.AssemblyReference.cache
+C:\Users\Ama Addae Montford\Desktop\dcit318-assignment4-11151818\dcit318-assignment4-1115818\PharmacyInventorySystem\obj\Debug\PharmacyInventorySystem.csproj.SuggestedBindingRedirects.cache
+C:\Users\Ama Addae Montford\Desktop\dcit318-assignment4-11151818\dcit318-assignment4-1115818\PharmacyInventorySystem\obj\Debug\PharmacyInventorySystem.csproj.CoreCompileInputs.cache
+C:\Users\Ama Addae Montford\Desktop\dcit318-assignment4-11151818\dcit318-assignment4-1115818\PharmacyInventorySystem\bin\Debug\PharmacyInventorySystem.exe
+C:\Users\Ama Addae Montford\Desktop\dcit318-assignment4-11151818\dcit318-assignment4-1115818\PharmacyInventorySystem\bin\Debug\PharmacyInventorySystem.pdb
+C:\Users\Ama Addae Montford\Desktop\dcit318-assignment4-11151818\dcit318-assignment4-1115818\PharmacyInventorySystem\obj\Debug\PharmacyInventorySystem.exe
+C:\Users\Ama Addae Montford\Desktop\dcit318-assignment4-11151818\dcit318-assignment4-1115818\PharmacyInventorySystem\obj\Debug\PharmacyInventorySystem.pdb
+C:\Users\agyap\Downloads\Internship\C Sharp\Assignment 4\dcit318-assignment4-11151818\dcit318-assignment4-1115818\PharmacyInventorySystem\bin\Debug\PharmacyInventorySystem.exe
+C:\Users\agyap\Downloads\Internship\C Sharp\Assignment 4\dcit318-assignment4-11151818\dcit318-assignment4-1115818\PharmacyInventorySystem\bin\Debug\PharmacyInventorySystem.pdb
+C:\Users\agyap\Downloads\Internship\C Sharp\Assignment 4\dcit318-assignment4-11151818\dcit318-assignment4-1115818\PharmacyInventorySystem\obj\Debug\PharmacyInventorySystem.csproj.AssemblyReference.cache
+C:\Users\agyap\Downloads\Internship\C Sharp\Assignment 4\dcit318-assignment4-11151818\dcit318-assignment4-1115818\PharmacyInventorySystem\obj\Debug\PharmacyInventorySystem.csproj.CoreCompileInputs.cache
+C:\Users\agyap\Downloads\Internship\C Sharp\Assignment 4\dcit318-assignment4-11151818\dcit318-assignment4-1115818\PharmacyInventorySystem\obj\Debug\PharmacyInventorySystem.exe
+C:\Users\agyap\Downloads\Internship\C Sharp\Assignment 4\dcit318-assignment4-11151818\dcit318-assignment4-1115818\PharmacyInventorySystem\obj\Debug\PharmacyInventorySystem.pdb
