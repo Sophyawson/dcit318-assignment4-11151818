@@ -1,0 +1,27 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Launch Medical Appointment System",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build-medical",
+            "program": "${workspaceFolder}/MedicalAppointmentSystem/bin/Debug/MedicalAppointmentSystem.exe",
+            "args": [],
+            "cwd": "${workspaceFolder}/MedicalAppointmentSystem",
+            "console": "internalConsole",
+            "stopAtEntry": false
+        },
+        {
+            "name": "Launch Pharmacy Inventory System",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build-pharmacy",
+            "program": "${workspaceFolder}/PharmacyInventorySystem/bin/Debug/PharmacyInventorySystem.exe",
+            "args": [],
+            "cwd": "${workspaceFolder}/PharmacyInventorySystem",
+            "console": "internalConsole",
+            "stopAtEntry": false
+        }
+    ]
+}

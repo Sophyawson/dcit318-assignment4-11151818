@@ -1,0 +1,72 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "build-medical",
+            "command": "msbuild",
+            "type": "process",
+            "args": [
+                "${workspaceFolder}/MedicalAppointmentSystem/MedicalAppointmentSystem.csproj",
+                "/property:GenerateFullPaths=true",
+                "/consoleloggerparameters:NoSummary"
+            ],
+            "problemMatcher": "$msCompile",
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        },
+        {
+            "label": "build-pharmacy",
+            "command": "msbuild",
+            "type": "process",
+            "args": [
+                "${workspaceFolder}/PharmacyInventorySystem/PharmacyInventorySystem.csproj",
+                "/property:GenerateFullPaths=true",
+                "/consoleloggerparameters:NoSummary"
+            ],
+            "problemMatcher": "$msCompile",
+            "group": "build"
+        },
+        {
+            "label": "build-all",
+            "dependsOrder": "sequence",
+            "dependsOn": [
+                "build-medical",
+                "build-pharmacy"
+            ],
+            "group": "build"
+        },
+        {
+            "label": "clean-medical",
+            "command": "msbuild",
+            "type": "process",
+            "args": [
+                "${workspaceFolder}/MedicalAppointmentSystem/MedicalAppointmentSystem.csproj",
+                "/t:Clean"
+            ],
+            "problemMatcher": "$msCompile",
+            "group": "build"
+        },
+        {
+            "label": "clean-pharmacy",
+            "command": "msbuild",
+            "type": "process",
+            "args": [
+                "${workspaceFolder}/PharmacyInventorySystem/PharmacyInventorySystem.csproj",
+                "/t:Clean"
+            ],
+            "problemMatcher": "$msCompile",
+            "group": "build"
+        },
+        {
+            "label": "clean-all",
+            "dependsOrder": "sequence",
+            "dependsOn": [
+                "clean-medical",
+                "clean-pharmacy"
+            ],
+            "group": "build"
+        }
+    ]
+}
